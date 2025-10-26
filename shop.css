@@ -1,0 +1,173 @@
+*{
+    font-family: monospace;
+}
+
+body{
+    overflow: hidden;
+    background: rgb(2,0,36);
+    background: radial-gradient(ellipse at 50% 50%, rgba(6, 143, 150, 1) 0%, rgba(7, 251, 255, 1) 50%, rgba(0, 0, 0, 1) 100%);
+    margin: 0;
+}
+
+main{
+    height: 90vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+header{
+    position: relative;
+    height: 5vh;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: hsl(0, 1%, 27%);
+    box-shadow: 0 0 5px 3px black;
+    z-index: 1;
+}
+
+header > h1{
+    text-align: center;
+    margin: 0;
+    width: 100%;
+    color: hsl(43, 74%, 49%);
+}
+
+footer{
+    position: relative;
+    box-shadow: 0 0 5px 3px black;
+    height: 5vh;
+    min-width: 100%;
+    background-color: hsl(0, 1%, 27%);
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    z-index: 1;
+}
+footer button{
+    display: block;
+    border-radius: 10px;
+    border: 3px solid hsl(43, 74%, 49%);
+    min-width: 20vw;
+    cursor: pointer;
+    height: 80%;
+    text-decoration: none;
+    font-size: 2em;
+    color: white;
+    background-color: hsl(0, 1%, 27%)
+}
+
+footer button:hover{
+    background-color: hsl(0, 1%, 37%);
+}
+
+footer audio{
+    position: absolute;
+    right: 5px;
+    max-width: 5%;
+    border: 3px solid hsl(43, 74%, 49%);
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+#treeContainer{
+    position: fixed;
+    min-width: 150vw;
+    min-height: 150vh;
+    cursor: pointer;
+    display: grid;
+    grid-template-areas: 
+                        "t1 t4 t2"
+                        "t3 t4 t5"
+                        "t6 t4 t7";
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+#treeContainer > div > img{
+    height: 20%;
+    width: 20%;
+}
+ 
+#treeContainer p{
+    margin: 0px;
+}
+
+#treeContainer > div{
+    position: relative;
+    width: 15vh;
+    height: 15vh;
+    border: 3px solid black;
+    border-radius: 50%;
+    color: white;
+    font-size: 1.7em;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-evenly;
+    padding: 10%;
+    box-shadow: 0 0 50px 20px hsla(0, 1%, 27%, 0.8);
+    transition: box-shadow 1.5s ease-out;
+}
+
+#treeContainer > div:hover{
+    background-color: hsla(0, 1%, 27%, 0.3);
+}
+
+#treeDiv1, #treeDiv6{
+    transform: translateX(22.5vw);
+}
+
+#treeDiv2, #treeDiv7{
+    transform: translateX(-22.5vw);
+}
+
+#treeContainer > div > div{
+    position: absolute;
+    border: 3px solid black;
+    border-radius: 10px;
+    min-width: 5vh;
+    min-height: 5vh;
+    transform: translateX(110%);
+    opacity: 0;
+    transition: opacity 2s ease;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    visibility: hidden;
+    font-size: .8em;
+    color: white;
+    background-color: hsla(0, 1%, 27%, 0.3);
+    padding: 5px;
+}
+
+#treeDiv4{
+    background-image: url(images/crystal.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+#treeContainer > div > p, img{
+    text-align: center;
+    font-size: clamp(0.5rem, 1vw, 4rem);
+    font-weight: bold;
+}
+/*#centerTreeChild{
+    width: 10vh;
+    height: 10vh;
+}
+
+#centerTreeChild::after{
+    position: relative;
+    left: -100px;
+    border: 3px solid;
+    content: "";
+}*/

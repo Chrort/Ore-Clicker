@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="images/money.png">
+    <title id="title"> Ore Clicker</title>
+</head>
+
+<body>
+    <header>
+        <h1 class="h">Ore Clicker by <i>CO</i></h1>
+    </header>
+    <main>
+        <div id="statsContainer">
+            <div class="stats">
+                <div id="money">
+                    <h2 id="hmoney">0 💰</h2>
+                </div>
+                <div id="dropdownContainer">
+                    <div id="dropdown">
+                        <div class="dropdown"></div>
+                        <div class="dropdown"></div>
+                        <div class="dropdown"></div>
+                        <div class="dropdown"></div>
+                        <div class="dropdown"></div>
+                        <div class="dropdown"></div>
+                        <div class="dropdown"></div>
+                        <div class="dropdown"></div>
+                        <div class="dropdown"></div>
+                        <div class="dropdown"></div>
+                        <div class="dropdown"></div>
+                        <div class="dropdown"></div>
+                    </div>
+                </div>
+                <div id="rbd" onclick="rebirth()">
+                    <h2 id="rebirth">Rebirth 💰 100b</h2>
+                </div>
+            </div>
+        </div>
+        <div class="p">
+            <div id="canvas">
+                <img src="images/ores/ore1.png" alt="coal" id="canvaspic">
+            </div>
+            <div class="worker">
+                <p id="w1" onclick="worker(`Coal Worker`, `w1`, 100, 0, 0)">
+                    Coal Worker <br>
+                    💰 100 📌 0
+                </p>
+                <p id="w2" onclick="worker(`Iron Worker`, `w2`, 250, 0, 1)">
+                    Iron Worker <br>
+                    💰 250 📌 0
+                </p>
+                <p id="w3" onclick="worker(`Tin Worker`, `w3`, 1000, 0, 2)">
+                    Tin Worker <br>
+                    💰 1k 📌 0
+                </p>
+                <p id="w4" onclick="worker(`Zinc Worker`, `w4`, 5000, 0, 3)">
+                    Zinc Worker <br>
+                    💰 5k 📌 0
+                </p>
+                <p id="w5" onclick="worker(`Gold Worker`, `w5`, 25000, 0, 4)">
+                    Gold Worker <br>
+                    💰 25k 📌 0
+                </p>
+                <p id="w6" onclick="worker(`Ruby Worker`, `w6`, 100000, 0, 5)">
+                    Ruby Worker <br>
+                    💰 100k 📌 0
+                </p>
+                <p id="w7" onclick="worker(`Emerald Worker`, `w7`, Math.pow(10, 6), 0, 6)">
+                    Emerald Worker <br>
+                    💰 1m 📌 0
+                </p>
+                <p id="w8" onclick="worker(`Topaz Worker`, `w8`, Math.pow(10, 6) * 5, 0, 7)">
+                    Topaz Worker <br>
+                    💰 5m 📌 0
+                </p>
+                <p id="w9" onclick="worker(`Amber Worker`, `w9`, Math.pow(10, 6) * 30, 0, 8)">
+                    Amber Worker <br>
+                    💰 30m 📌 0
+                </p>
+                <p id="w10" onclick="worker(`Garnet Worker`, `w10`, Math.pow(10, 8) * 2.5, 0, 9)">
+                    Garnet Worker <br>
+                    💰 250m 📌 0
+                </p>
+                <p id="w11" onclick="worker(`Pearl Worker`, `w11`, Math.pow(10, 9), 0, 10)">
+                    Pearl Worker <br>
+                    💰 1b 📌 0
+                </p>
+                <p id="w12" onclick="worker(`Diamond Worker`, `w12`, Math.pow(10, 10), 0, 11)">
+                    Diamond Worker <br>
+                    💰 10b 📌 0
+                </p>
+            </div>
+        </div>
+        <div id="rebirthAnimation">
+            <div id="rebirthBackground"></div>
+            <h2 id="rebirthText"></h2>
+            <button id="rebirthBtn">Claim</button>
+        </div>
+    </main>
+    <footer>
+        <div id="crystals">
+        </div>
+        <button id="shopButton">Shop</button>
+        <button>Mine</button>
+        <button id="storageButton">Storage</button>
+        <audio src="audio/backgroundMusic.mp3" autoplay controls></audio>
+    </footer>
+    <script src="index.js"></script>
+</body>
+
+</html>
